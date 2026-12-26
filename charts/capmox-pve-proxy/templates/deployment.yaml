@@ -34,7 +34,8 @@ spec:
         seccompProfile:
           type: RuntimeDefault
       # Replicas on different Kubernetes nodes where possible, but never left pending
-      # for want of one.
+      # for want of one. Without matchLabelKeys, a rollout also counts the old pods,
+      # and can put all the new ones on the same node.
       topologySpreadConstraints:
         - maxSkew: 1
           topologyKey: kubernetes.io/hostname
@@ -42,6 +43,7 @@ spec:
           labelSelector:
             matchLabels:
               {{- include "capmox-pve-proxy.selectorLabels" . | nindent 14 }}
+          matchLabelKeys: [pod-template-hash]
       {{- with .Values.nodeSelector }}
       nodeSelector:
         {{- toYaml . | nindent 8 }}
