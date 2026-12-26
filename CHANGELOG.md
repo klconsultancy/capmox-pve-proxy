@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/klconsultancy/capmox-pve-proxy/compare/v0.2.0...v0.2.1) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update image ([#53](https://github.com/klconsultancy/capmox-pve-proxy/issues/53)) ([a365dd0](https://github.com/klconsultancy/capmox-pve-proxy/commit/a365dd0573c569f7b18297ad125de06a98b61955))
+
 ## [0.2.0](https://github.com/klconsultancy/capmox-pve-proxy/compare/v0.1.1...v0.2.0) (2026-11-07)
 
 
