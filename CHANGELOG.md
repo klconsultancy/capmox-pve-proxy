@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.2](https://github.com/klconsultancy/capmox-pve-proxy/compare/v0.2.1...v0.2.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **chart:** keep replicas on different nodes after a rollout ([#55](https://github.com/klconsultancy/capmox-pve-proxy/issues/55)) ([29d2710](https://github.com/klconsultancy/capmox-pve-proxy/commit/29d27100e3c49ac6c833e647ff549aa046d589e6))
+
 ## [0.2.1](https://github.com/klconsultancy/capmox-pve-proxy/compare/v0.2.0...v0.2.1) (2026-12-26)
 
 
