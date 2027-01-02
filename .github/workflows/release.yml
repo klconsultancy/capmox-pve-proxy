@@ -116,7 +116,7 @@ jobs:
           persist-credentials: false
       - uses: azure/setup-helm@9bc31f4ebc9c6b171d7bfbaa5d006ae7abdb4310 # v5.0.1
         with:
-          version: v4.3.1
+          version: v4.3.3
       # sed rather than yq, which would drop values.yaml's blank lines; yq checks the
       # result. The chart's version is the tag's, so a release candidate's chart is one
       # too: release-please has not bumped Chart.yaml for it.
